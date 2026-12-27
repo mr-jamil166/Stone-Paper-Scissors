@@ -23,4 +23,4 @@ A simple Stone Paper Scissors game built using HTML, CSS, and JavaScript.
 
 Mostafizur Rahman Jamil
 
-GitHub: [Visit My Profile] (https://github.com/mr-jamil166)
+GitHub: [Visit My Profile](https://github.com/mr-jamil166)
