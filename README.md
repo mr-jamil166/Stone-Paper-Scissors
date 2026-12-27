@@ -4,7 +4,7 @@ A simple Stone Paper Scissors game built using HTML, CSS, and JavaScript.
 
 🚀 Live Demo
 
-"Play Game" (YOUR_LIVE_WEBSITE_URL)
+"Play Game" (https://mr-jamil166.github.io/Stone-Paper-Scissors/)
 
 ✨ Features
 
@@ -21,6 +21,6 @@ A simple Stone Paper Scissors game built using HTML, CSS, and JavaScript.
 
 👨‍💻 Author
 
-Your Name
+Mostafizur Rahman Jamil
 
 GitHub: YOUR_GITHUB_PROFILE_URL
