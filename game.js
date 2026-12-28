@@ -29,7 +29,7 @@ else{
 const draw=()=>{
 console.log("Choice was draw");
 msg.innerText="The game was draw! Play again.";
-msg.style.backgroundColor="blue";
+msg.style.backgroundColor="skyblue";
 }
 const playgame=(userChoice)=>{
  console.log("User choice is",userChoice);
